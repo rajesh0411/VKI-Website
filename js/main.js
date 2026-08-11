@@ -1,0 +1,3 @@
+initNav();
+initReveal();
+initForm();

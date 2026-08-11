@@ -1,0 +1,78 @@
+header.site {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 22px 0;
+  transition: all 0.35s ease;
+  border-bottom: 1px solid transparent;
+}
+header.site.scrolled {
+  background: rgba(16,42,31,0.92);
+  backdrop-filter: blur(10px);
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line-dark);
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-mark {
+  height: 64px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+.brand-mark img { height: 100%; width: auto; display: block; }
+.footer-brand .brand-mark { height: 52px; padding: 7px 9px; }
+.brand-text { line-height: 1.15; }
+.brand-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--paper);
+  letter-spacing: 0.01em;
+}
+.brand-sub {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 2px;
+}
+nav.links { display: flex; gap: 34px; }
+nav.links a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--cream-ink);
+  letter-spacing: 0.01em;
+  transition: color 0.2s ease;
+}
+nav.links a:hover { color: var(--gold); }
+.nav-cta { display: flex; align-items: center; gap: 18px; }
+.hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; padding: 6px; }
+.hamburger span { width: 22px; height: 1.5px; background: var(--paper); display: block; }
+@media (max-width: 880px) {
+  nav.links { display: none; }
+  .hamburger { display: flex; }
+  .nav-cta .btn { display: none; }
+}
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--navy-deep);
+  z-index: 99;
+  padding: 110px 32px 40px;
+  flex-direction: column;
+  gap: 28px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 26px;
+  color: var(--paper);
+  border-bottom: 1px solid var(--line-dark);
+  padding-bottom: 18px;
+}
