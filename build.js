@@ -29,9 +29,9 @@ function build() {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Viraj Keshav International — Moringa Powder Exporters</title>
   <meta name="description" content="Viraj Keshav International exports export-grade moringa leaf powder from India — sourced, dried, milled and packed to specification for food, nutraceutical and cosmetic buyers.">
-  <link rel="icon" type="image/png" href="assets/VKLogo-Transparent.png">
-  <link rel="shortcut icon" href="assets/VKLogo-Transparent.png">
-  <link rel="apple-touch-icon" href="assets/VKLogo-Transparent.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
+  <link rel="shortcut icon" href="assets/favicon.png?v=3">
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=3">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
