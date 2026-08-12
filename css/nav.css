@@ -16,13 +16,17 @@ header.site.scrolled {
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand-mark {
   height: 64px;
-  padding: 6px 10px;
-  border: 1px solid var(--line);
-  background: var(--paper);
   display: flex; align-items: center; justify-content: center;
   flex-shrink: 0;
   border-radius: 2px;
 }
+header.site .brand-mark {
+  height: 92px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+header.site.scrolled .brand-mark { height: 82px; }
 .brand-mark img { height: 100%; width: auto; display: block; }
 .footer-brand .brand-mark { height: 52px; padding: 7px 9px; }
 .brand-text { line-height: 1.15; }
@@ -55,6 +59,8 @@ nav.links a:hover { color: var(--gold); }
 .hamburger span { width: 22px; height: 1.5px; background: var(--paper); display: block; }
 @media (max-width: 880px) {
   nav.links { display: none; }
+  header.site .brand-mark { height: 76px; }
+  header.site.scrolled .brand-mark { height: 68px; }
   .hamburger { display: flex; }
   .nav-cta .btn { display: none; }
 }
