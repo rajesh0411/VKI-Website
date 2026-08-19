@@ -28,7 +28,12 @@ header.site .brand-mark {
   background: transparent;
 }
 .brand-mark img { height: 100%; width: auto; display: block; }
-.footer-brand .brand-mark { height: 72px; padding: 0; }
+.footer-brand .brand-mark {
+  height: 92px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
 .brand-text { line-height: 1.15; }
 .brand-name {
   font-family: 'Space Grotesk', sans-serif;
@@ -47,7 +52,7 @@ header.site .brand-mark {
 }
 nav.links { display: flex; gap: 34px; }
 nav.links a {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 500;
   color: var(--navy);
   letter-spacing: 0.01em;

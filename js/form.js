@@ -2,16 +2,28 @@
 // enter deepajoshi0411@gmail.com and copy the access key into contact.html
 
 function initForm() {
-  document.getElementById('year').textContent = new Date().getFullYear();
+  const yearEl = document.getElementById('year');
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
 
-  document.getElementById('catalogBtn').addEventListener('click', () => {
-    document.getElementById('catalogNote').classList.add('show');
-    document.getElementById('fmessage').focus();
-  });
+  const catalogBtn = document.getElementById('catalogBtn');
+  if (catalogBtn) {
+    catalogBtn.addEventListener('click', () => {
+      const catalogNote = document.getElementById('catalogNote');
+      const messageEl = document.getElementById('fmessage');
+      if (catalogNote) catalogNote.classList.add('show');
+      if (messageEl) messageEl.focus();
+    });
+  }
 
-  document.getElementById('inquiryForm').addEventListener('submit', function (e) {
+  const inquiryForm = document.getElementById('inquiryForm');
+  if (!inquiryForm) return;
+
+  inquiryForm.addEventListener('submit', function (e) {
     e.preventDefault();
     const btn = this.querySelector('button[type="submit"]');
+    if (!btn) return;
     btn.textContent = 'Sending…';
     btn.disabled = true;
 
@@ -37,7 +49,7 @@ function initForm() {
         btn.disabled = false;
       })
       .catch(() => {
-        alert('Network error — please email virajkeshavinternational@gmail.com directly.');
+        alert('Network error — please email info@virajkeshavinternational.com directly.');
         btn.textContent = 'Send Inquiry';
         btn.disabled = false;
       });

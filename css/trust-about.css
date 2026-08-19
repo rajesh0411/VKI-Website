@@ -2,7 +2,7 @@
 .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
 .trust-item { padding: 46px 30px; border-left: 1px solid var(--line); }
 .trust-item:first-child { border-left: none; padding-left: 0; }
-.trust-item svg { width: 26px; height: 26px; color: var(--navy); margin-bottom: 18px; }
+.trust-item svg { width: 32px; height: 32px; color: var(--navy); margin-bottom: 18px; }
 .trust-item h4 { font-size: 15px; margin-bottom: 8px; }
 .trust-item p { font-size: 13.5px; color: var(--ink-soft); }
 @media (max-width: 860px) {
