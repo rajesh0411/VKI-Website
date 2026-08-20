@@ -87,6 +87,18 @@ nav.links a:hover { color: var(--navy-soft); }
   gap: 28px;
 }
 .mobile-menu.open { display: flex; }
+.mobile-menu-close {
+  align-self: flex-end;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: var(--paper);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 10px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
 .mobile-menu a {
   font-family: 'Space Grotesk', sans-serif;
   font-size: 26px;

@@ -5,12 +5,18 @@
   flex-direction: column;
   justify-content: center;
 }
-@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; gap: 46px; } }
+@media (max-width: 900px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 46px; }
+  .contact .container { max-width: 100%; }
+}
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
 @media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
-.field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; min-width: 0; }
 .field label { font-size: 12px; font-family: 'IBM Plex Mono', monospace; letter-spacing: 0.05em; text-transform: uppercase; color: var(--cream-ink); }
 .field input, .field select, .field textarea {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   border: 1px solid var(--line);
   background: var(--paper);
   padding: 13px 14px;
