@@ -16,24 +16,25 @@
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 18px;
 }
-@media (max-width: 760px) { .gallery-grid { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 500px) { .gallery-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .gallery-grid { grid-template-columns: 1fr; } }
 .g-frame {
   aspect-ratio: 4/3;
-  border: 1px dashed var(--line);
+  border: 1px solid var(--line);
   background: var(--husk);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  text-align: center;
-  padding: 20px;
+  overflow: hidden;
+  position: relative;
 }
-.g-frame svg { width: 24px; height: 24px; color: var(--ink-soft); }
+.g-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
 .g-frame .mono { font-size: 10px; color: var(--ink-soft); text-transform: uppercase; }
 .g-frame p { font-size: 13px; font-weight: 600; color: var(--ink); font-family: 'Space Grotesk', sans-serif; }
 .gallery-note { margin-top: 24px; font-size: 13px; color: var(--ink-soft); }
