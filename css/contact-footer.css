@@ -1,5 +1,10 @@
 .contact { background: var(--navy); color: var(--cream-ink); }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
+.contact-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; gap: 46px; } }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
 @media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
